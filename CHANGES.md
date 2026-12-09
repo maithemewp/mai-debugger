@@ -1,10 +1,11 @@
 # Changelog
 
-## 0.4.0 (2026-08-17)
+## 0.4.0 (2026-12-09)
 
 * Added: `MAI_DEBUGGER_KEY`. Define it in `wp-config.php` and the Whoops error page only renders for a request carrying it as `?maidebugger=<key>`. Everyone else gets WordPress' normal error output, so the plugin can sit on a live site without printing file paths and source code to visitors. Leave the constant undefined and nothing changes.
 * Changed: Whoops now escalates only what PHP itself treats as fatal. Uncaught exceptions and real fatals still get the full Whoops page. Notices, warnings and deprecations no longer do.
 * Changed: Non-fatal errors are handed back to PHP instead of being suppressed, so they keep landing in `debug.log`. Whoops' own `silenceErrorsInPaths()` was not used for this: it stops PHP's internal handler from running, so the error never gets logged at all.
+* Changed: Updated Whoops to 2.19.4, Symfony VarDumper to 6.4.51 and the plugin updater to version 6.0.
 * Fixed: A single deprecation from a vendored library no longer white-screens the whole site.
 * Fixed: `?maidebugger=deactivate` now redirects to the same URL with its own query arg removed. It was using `add_query_arg( [] )`, which returns the current URI untouched, so the redirect landed back on `?maidebugger=deactivate`.
 * Fixed: Sites no longer die when a plugin loads translations before `init`. A plugin whose outbound request fails will often build its error message with `__()`, which trips WordPress 6.7's `_load_textdomain_just_in_time` notice. Seen with Download Monitor and WP Migrate DB Pro.

@@ -1,13 +1,14 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-09 by Claude (Opus 5.5)
 
 ## Now
 
-The latest tag is 0.3.0. The header already says 0.4.0, which is unreleased: `develop` carries the `MAI_DEBUGGER_KEY` and Whoops changes from CHANGES.md, PUC 6.0, and the fleet "current and consistent" pass. That pass updated filp/whoops to 2.19.4 and symfony/var-dumper to 6.4.51, pinned `config.platform.php` to `Requires PHP` 8.1, added PHPStan at level 5 with a day-one baseline (1 error), and copied the fleet exclusion list into `.distignore` and `.gitattributes`.
+0.4.0 is released (tag `0.4.0`): `MAI_DEBUGGER_KEY`, Whoops only for real fatals, the deactivate redirect fix, PUC 6.0, Whoops 2.19.4 and var-dumper 6.4.51, plus the fleet pass (platform pinned to 8.1, PHPStan level 5, fleet exclusion list). Smoke-tested before release: a deprecation leaves the page up and lands in debug.log, a fatal shows Whoops with no key, with a key only `?maidebugger=<key>` sees Whoops (others get the core critical-error page), and `?maidebugger=deactivate` deactivates and redirects without the arg.
 
 ## Next
 
-- Release 0.4.0 when Mike approves it (Group B walk in `~/Plugins/.agents/2026-12-07-fleet-current-plan.md`).
+- Seven sites ran 0.3.0 active on 2026-12-08 with no key, so a fatal shows Whoops (paths, source, cookies, $_SERVER, $_ENV) to every visitor. Each needs `MAI_DEBUGGER_KEY` in wp-config or the plugin deactivated. Per-site call for Mike.
+- 36 more sites have it installed inactive, mostly 0.1.x.
 - Open idea in TODO.md: answer blocked outbound requests in mai-local-isolate instead.
 
 ## Blocked / waiting on
