@@ -1,0 +1,7 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MAI_DEBUGGER_KEY not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-debugger.php
