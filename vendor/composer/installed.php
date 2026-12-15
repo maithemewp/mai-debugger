@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'filp/whoops' => array(
-            'pretty_version' => '2.19.4',
-            'version' => '2.19.4.0',
-            'reference' => '288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb',
+            'pretty_version' => '2.19.5',
+            'version' => '2.19.5.0',
+            'reference' => '02574d08703aa9999b33dd91e847804fd149167a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../filp/whoops',
             'aliases' => array(),
