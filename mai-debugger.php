@@ -6,6 +6,7 @@
  * Description:     An aggressive debugging plugin with Whoops and Symfony var-dumper.
  * Version:         0.4.0
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
