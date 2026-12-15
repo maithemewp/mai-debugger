@@ -17,7 +17,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-debugger` prints only the plugin name.
 - `composer install && composer stan` reports no errors (run it in a throwaway copy).
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - Smoke: any local Herd site that symlinks the plugin and has it active. Homepage 200, no Whoops output.
