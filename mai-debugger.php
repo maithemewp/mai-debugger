@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Debugger
  * Plugin URI:      https://bizbudding.com/mai-theme/
  * Description:     An aggressive debugging plugin with Whoops and Symfony var-dumper.
- * Version:         0.4.0
+ * Version:         0.4.1
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *

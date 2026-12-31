@@ -1,7 +1,8 @@
 # Changelog
 
-## 0.4.1 (TBD)
+## 0.4.1 (2026-12-30)
 
+* Changed: [Developers] Updated filp/whoops to 2.19.5.
 * Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
 
 ## 0.4.0 (2026-12-09)
