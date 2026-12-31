@@ -4,8 +4,9 @@
  * Plugin Name:     Mai Debugger
  * Plugin URI:      https://bizbudding.com/mai-theme/
  * Description:     An aggressive debugging plugin with Whoops and Symfony var-dumper.
- * Version:         0.4.0
+ * Version:         0.4.1
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -17,6 +18,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 // Must be at the top of the file.
 // use Symfony\Component\VarDumper\VarDumper;
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Debugger'
+	)
+) {
+	return;
+}
 
 // Include vendor libraries.
 require_once __DIR__ . '/vendor/autoload.php';

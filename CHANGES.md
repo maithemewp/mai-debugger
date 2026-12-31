@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1 (2026-12-30)
+
+* Changed: [Developers] Updated filp/whoops to 2.19.5.
+* Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 0.4.0 (2026-12-09)
 
 * Added: `MAI_DEBUGGER_KEY`. Define it in `wp-config.php` and the Whoops error page only renders for a request carrying it as `?maidebugger=<key>`. Everyone else gets WordPress' normal error output, so the plugin can sit on a live site without printing file paths and source code to visitors. Leave the constant undefined and nothing changes.
